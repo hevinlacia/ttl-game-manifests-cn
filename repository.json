@@ -1,0 +1,11 @@
+{
+  "name": "CN game manifests for TwintailLauncher",
+  "description": "Third-party manifests for miHoYo CN (mainland China) game servers on TwintailLauncher. Auto-generated from the official CN HoYoPlay API.",
+  "maintainers": ["ttl-cn-manifests"],
+  "manifests": [
+    "hk4e_cn.json",
+    "hkrpg_cn.json",
+    "nap_cn.json",
+    "bh3_cn.json"
+  ]
+}
